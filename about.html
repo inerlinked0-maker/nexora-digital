@@ -11,136 +11,50 @@
 html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#080d19;color:#fff;line-height:1.7}
 a{text-decoration:none;color:inherit}
-
-header{
-padding:20px 7%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-background:#0c1425;
-border-bottom:1px solid #263047
-}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:#0c1425;border-bottom:1px solid #263047}
 .logo{font-size:23px;font-weight:900;white-space:nowrap}
 .logo span{color:#d9ad55}
 nav{display:flex;flex-wrap:wrap;gap:15px}
 nav a{font-size:13px;color:#ddd}
-nav a:hover{color:#d9ad55}
-
-.hero{
-padding:105px 8%;
-background:
-radial-gradient(circle at 85% 20%,#263a5e 0%,transparent 35%),
-linear-gradient(135deg,#101d35,#080d19 75%);
-border-bottom:1px solid #263047
-}
+nav a:hover,nav a.active{color:#d9ad55}
+.hero{padding:105px 8%;background:radial-gradient(circle at 85% 20%,#263a5e 0%,transparent 35%),linear-gradient(135deg,#101d35,#080d19 75%);border-bottom:1px solid #263047}
 .hero-content{max-width:800px}
 .tag{color:#d9ad55;font-size:12px;font-weight:bold;letter-spacing:3px}
 h1{font-size:clamp(40px,6vw,65px);line-height:1.15;margin:18px 0}
 .hero p{font-size:17px;color:#c4cede;max-width:700px}
-
-.btn{
-display:inline-block;
-background:#d9ad55;
-color:#101522;
-padding:14px 25px;
-border-radius:5px;
-font-weight:bold;
-margin-top:25px
-}
+.btn{display:inline-block;background:#d9ad55;color:#101522;padding:14px 25px;border-radius:5px;font-weight:bold;margin-top:25px}
 .btn:hover{background:#f0c979}
-
 section{padding:75px 8%}
 .section-heading{text-align:center;margin-bottom:40px}
 .section-heading h2{font-size:34px;margin-bottom:10px}
 .section-heading p{color:#aeb8c9}
-
-.intro-grid{
-display:grid;
-grid-template-columns:1.1fr .9fr;
-gap:45px;
-align-items:center
-}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
 .intro h2{font-size:35px;margin:15px 0}
 .intro p{color:#bdc7d6;margin-bottom:15px}
-
-.brand-panel{
-background:linear-gradient(145deg,#142440,#0b1221);
-border:1px solid #354968;
-border-radius:12px;
-padding:40px;
-text-align:center
-}
-.brand-symbol{
-font-size:75px;
-font-weight:900;
-color:#d9ad55;
-line-height:1
-}
+.brand-panel{background:linear-gradient(145deg,#142440,#0b1221);border:1px solid #354968;border-radius:12px;padding:40px;text-align:center}
+.brand-symbol{font-size:75px;font-weight:900;color:#d9ad55;line-height:1}
 .brand-panel h3{font-size:25px;margin:15px 0}
 .brand-panel h3 span{color:#d9ad55}
 .brand-panel p{color:#bdc7d6}
-
 .values{background:#0d1628}
-.value-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px
-}
-.value-card{
-padding:28px;
-background:#111b2d;
-border:1px solid #293a55;
-border-radius:9px
-}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.value-card{padding:28px;background:#111b2d;border:1px solid #293a55;border-radius:9px}
 .value-card .number{color:#d9ad55;font-size:13px;font-weight:bold}
 .value-card h3{margin:12px 0}
 .value-card p{font-size:14px;color:#b8c2d1}
-
-.services-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:17px
-}
-.service{
-padding:22px;
-background:#111b2d;
-border:1px solid #293a55;
-border-radius:8px
-}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.service{padding:22px;background:#111b2d;border:1px solid #293a55;border-radius:8px}
 .service span{color:#d9ad55;font-size:12px;font-weight:bold}
 .service h3{font-size:17px;margin-top:8px}
-
 .process{background:#0d1628}
-.process-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:18px
-}
-.process-card{
-background:#111b2d;
-border:1px solid #293a55;
-border-radius:9px;
-padding:24px
-}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.process-card{background:#111b2d;border:1px solid #293a55;border-radius:9px;padding:24px}
 .process-card strong{font-size:25px;color:#d9ad55}
 .process-card h3{margin:10px 0}
 .process-card p{font-size:14px;color:#bdc7d6}
-
-.cta{
-text-align:center;
-background:linear-gradient(135deg,#17243b,#0b1221)
-}
+.cta{text-align:center;background:linear-gradient(135deg,#17243b,#0b1221)}
 .cta p{color:#c2cada}
-
-footer{
-text-align:center;
-padding:28px;
-background:#050912;
-color:#929db0;
-font-size:13px
-}
-
+footer{text-align:center;padding:28px;background:#050912;color:#929db0;font-size:13px}
 @media(max-width:850px){
 header{align-items:flex-start;flex-direction:column}
 .intro-grid{grid-template-columns:1fr}
@@ -164,12 +78,18 @@ section{padding:55px 6%}
 <a href="website-design.html">Website Design</a>
 <a href="logo-branding.html">Logo & Branding</a>
 <a href="cv-resume.html">CV & Resume</a>
-<a href="social-media-design.html">Social Media</a>
+<a href="social-media-design.html">Social Media Design</a>
+<a href="social-media-marketing.html">Social Media Marketing</a>
 <a href="flyers-advertising.html">Flyers & Ads</a>
 <a href="ecommerce-solutions.html">E-commerce</a>
 <a href="amazon-promotion.html">Amazon Promotion</a>
+<a href="seo-services.html">SEO Services</a>
+<a href="ai-video-editing.html">AI Video & Editing</a>
+<a href="digital-advertising.html">Digital Advertising</a>
+<a href="email-marketing.html">Email Marketing</a>
+<a href="business-presentation.html">Business Presentations</a>
 <a href="portfolio.html">Portfolio</a>
-<a href="about.html">About</a>
+<a class="active" href="about.html">About</a>
 <a href="contact.html">Contact</a>
 </nav>
 </header>
@@ -191,24 +111,20 @@ website development and digital solutions.
 
 <section>
 <div class="intro-grid">
-
 <div class="intro">
 <div class="tag">WHO WE ARE</div>
 <h2>Ideas Deserve Great Digital Experiences.</h2>
-
 <p>
 NEXORA DIGITAL is a creative digital services brand focused on
 helping people and businesses present themselves professionally
 in an increasingly digital world.
 </p>
-
 <p>
 From websites and branding to professional documents,
 marketing graphics and e-commerce solutions, our services
 are designed around clear communication, thoughtful design
 and practical digital needs.
 </p>
-
 <p>
 We believe good design should do more than look attractive.
 It should communicate a message, support a goal and create
@@ -224,7 +140,6 @@ a professional impression.
 Creative services for brands, businesses and professionals.
 </p>
 </div>
-
 </div>
 </section>
 
@@ -241,31 +156,26 @@ Creative services for brands, businesses and professionals.
 <h3>Fresh Thinking</h3>
 <p>We approach each brief with creativity and aim to develop designs that communicate clearly.</p>
 </div>
-
 <div class="value-card">
 <div class="number">02 / QUALITY</div>
 <h3>Attention to Detail</h3>
 <p>We value thoughtful layouts, consistent branding and careful presentation.</p>
 </div>
-
 <div class="value-card">
 <div class="number">03 / PURPOSE</div>
 <h3>Meaningful Solutions</h3>
 <p>We aim to understand the purpose behind each project before developing its creative direction.</p>
 </div>
-
 <div class="value-card">
 <div class="number">04 / COMMUNICATION</div>
 <h3>Clear Collaboration</h3>
 <p>We believe clear communication helps projects move forward with shared expectations.</p>
 </div>
-
 <div class="value-card">
 <div class="number">05 / FLEXIBILITY</div>
 <h3>Different Possibilities</h3>
 <p>We work across different creative and digital service categories to address different project needs.</p>
 </div>
-
 <div class="value-card">
 <div class="number">06 / IMPROVEMENT</div>
 <h3>Continuous Learning</h3>
@@ -311,19 +221,16 @@ Creative services for brands, businesses and professionals.
 <h3>Understand</h3>
 <p>We learn about your goals, requirements and intended audience.</p>
 </div>
-
 <div class="process-card">
 <strong>02</strong>
 <h3>Plan</h3>
 <p>We identify a suitable direction, scope and project requirements.</p>
 </div>
-
 <div class="process-card">
 <strong>03</strong>
 <h3>Create</h3>
 <p>We develop the design or digital solution and review the work.</p>
 </div>
-
 <div class="process-card">
 <strong>04</strong>
 <h3>Deliver</h3>

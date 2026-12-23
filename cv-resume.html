@@ -9,11 +9,11 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#080d19;color:#fff;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#0c1425;border-bottom:1px solid #263047}
+header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;background:#0c1425;border-bottom:1px solid #263047;position:sticky;top:0;z-index:100}
 .logo{font-size:23px;font-weight:900}
 .logo span{color:#d9ad55}
 nav{display:flex;flex-wrap:wrap;gap:12px}
-nav a{color:#ddd;font-size:13px}
+nav a{color:#ddd;font-size:12px;white-space:nowrap}
 nav a:hover{color:#d9ad55}
 .hero{padding:100px 8%;background:linear-gradient(90deg,rgba(5,10,22,.96),rgba(5,10,22,.55)),url('https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=85') center/cover}
 .hero-content{max-width:700px}
@@ -44,9 +44,13 @@ section{padding:75px 8%}
 .cta{text-align:center;background:linear-gradient(135deg,#17243b,#0b1221)}
 .cta p{color:#c2cada}
 footer{text-align:center;padding:28px;background:#050912;color:#8d98aa;font-size:13px}
+@media(max-width:1050px){
+header{justify-content:center}
+nav{justify-content:center}
+}
 @media(max-width:800px){
-header{align-items:flex-start;gap:15px;flex-direction:column}
-nav{gap:10px}
+header{gap:15px}
+nav{gap:10px;justify-content:center}
 .services{grid-template-columns:1fr 1fr}
 .why-grid{grid-template-columns:1fr}
 .process{grid-template-columns:1fr 1fr}
@@ -55,6 +59,7 @@ nav{gap:10px}
 </style>
 </head>
 <body>
+
 <header>
 <a class="logo" href="index.html">NEXORA <span>DIGITAL</span></a>
 <nav>
@@ -62,10 +67,16 @@ nav{gap:10px}
 <a href="website-design.html">Website Design</a>
 <a href="logo-branding.html">Logo & Branding</a>
 <a href="cv-resume.html">CV & Resume</a>
-<a href="social-media-design.html">Social Media</a>
+<a href="social-media-design.html">Social Media Design</a>
+<a href="social-media-marketing.html">Social Media Marketing</a>
 <a href="flyers-advertising.html">Flyers & Ads</a>
 <a href="ecommerce-solutions.html">E-commerce</a>
 <a href="amazon-promotion.html">Amazon Promotion</a>
+<a href="seo-services.html">SEO Services</a>
+<a href="ai-video-editing.html">AI Video & Editing</a>
+<a href="digital-advertising.html">Digital Advertising</a>
+<a href="email-marketing.html">Email Marketing</a>
+<a href="business-presentation.html">Business Presentations</a>
 <a href="portfolio.html">Portfolio</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
