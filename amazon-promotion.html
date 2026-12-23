@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,23 +9,28 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--gold:#d6ad55;--bg:#080d19;--panel:#101827;--white:#fff;--muted:#aeb6c4}
+:root{--gold:#d9ad55;--bg:#080d19;--panel:#101827;--white:#fff;--muted:#aeb6c4}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.7}
 a{text-decoration:none;color:inherit}
 
 header{
-background:#080d19;
-border-bottom:1px solid rgba(214,173,85,.3);
-position:sticky;top:0;z-index:100;
-padding:17px 5%;
-display:flex;align-items:center;justify-content:space-between;
-gap:25px;flex-wrap:wrap
+background:#0c1425;
+border-bottom:1px solid #263047;
+position:sticky;
+top:0;
+z-index:100;
+padding:20px 7%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+flex-wrap:wrap
 }
-.logo{font-size:25px;font-weight:900;letter-spacing:2px;white-space:nowrap}
+.logo{font-size:23px;font-weight:900;white-space:nowrap}
 .logo span{color:var(--gold)}
-nav{display:flex;align-items:center;justify-content:center;gap:19px;flex-wrap:wrap}
-nav a{font-size:12px;font-weight:bold;color:#e5e7eb;transition:.2s}
+nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav a{font-size:13px;color:#ddd;transition:.2s}
 nav a:hover,nav a.active{color:var(--gold)}
 
 .hero{
@@ -32,7 +38,7 @@ padding:110px 8%;
 text-align:center;
 background:radial-gradient(ellipse at 50% 0%,#263044 0%,#111a2a 40%,#080d19 80%)
 }
-.tag{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:4px;text-transform:uppercase}
+.tag{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
 h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin:22px auto;max-width:950px}
 h1 span,.gold{color:var(--gold)}
 .hero p{max-width:730px;margin:auto;color:#c3cad5;font-size:17px}
@@ -67,16 +73,16 @@ footer{padding:30px 8%;border-top:1px solid #263247;text-align:center;color:#899
 footer span{color:var(--gold)}
 
 @media(max-width:1050px){
-header{justify-content:center}
+header{align-items:flex-start;flex-direction:column}
 nav{gap:15px}
 .grid{grid-template-columns:repeat(2,1fr)}
 .steps{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
-header{padding:18px 4%;gap:15px}
+header{padding:18px 6%;gap:15px}
 .logo{font-size:23px}
 nav{gap:12px}
-nav a{font-size:11px}
+nav a{font-size:12px}
 .hero{padding:75px 6%}
 section{padding:65px 6%}
 .grid,.steps{grid-template-columns:1fr}
@@ -87,7 +93,7 @@ section{padding:65px 6%}
 <body>
 
 <header>
-<a href="index.html" class="logo">NEXORA<span>.</span></a>
+<a href="index.html" class="logo">NEXORA <span>DIGITAL</span></a>
 <nav>
 <a href="index.html">Home</a>
 <a href="website-design.html">Website Design</a>
