@@ -9,191 +9,57 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{
-font-family:Arial,sans-serif;
-background:#080d19;
-color:#fff;
-line-height:1.6
-}
+body{font-family:Arial,sans-serif;background:#080d19;color:#fff;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{
-padding:20px 7%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:#0c1425;
-border-bottom:1px solid #263047;
-gap:20px
-}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#0c1425;border-bottom:1px solid #263047;gap:20px}
 .logo{font-size:23px;font-weight:900;white-space:nowrap}
 .logo span{color:#d9ad55}
 nav{display:flex;flex-wrap:wrap;gap:15px}
 nav a{color:#ddd;font-size:13px}
 nav a:hover{color:#d9ad55}
-.hero{
-padding:110px 8%;
-background:
-radial-gradient(circle at 80% 30%,#24385c 0%,transparent 35%),
-linear-gradient(135deg,#101d35,#080d19 70%);
-border-bottom:1px solid #263047
-}
+.hero{padding:110px 8%;background:radial-gradient(circle at 80% 30%,#24385c 0%,transparent 35%),linear-gradient(135deg,#101d35,#080d19 70%);border-bottom:1px solid #263047}
 .hero-content{max-width:800px}
-.tag{
-color:#d9ad55;
-font-size:12px;
-font-weight:bold;
-letter-spacing:3px
-}
-h1{
-font-size:clamp(40px,6vw,68px);
-line-height:1.12;
-margin:18px 0
-}
+.tag{color:#d9ad55;font-size:12px;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.12;margin:18px 0}
 .hero p{color:#c5cede;font-size:17px;max-width:650px}
-.btn{
-display:inline-block;
-background:#d9ad55;
-color:#101522;
-padding:14px 25px;
-border-radius:5px;
-font-weight:bold;
-margin-top:25px
-}
+.btn{display:inline-block;background:#d9ad55;color:#101522;padding:14px 25px;border-radius:5px;font-weight:bold;margin-top:25px}
 .btn:hover{background:#f0c979}
 section{padding:75px 8%}
 .heading{text-align:center;margin-bottom:40px}
 .heading h2{font-size:34px;margin-bottom:10px}
 .heading p{color:#aeb8c9}
-.notice{
-max-width:850px;
-margin:0 auto 35px;
-background:#111b2d;
-border:1px solid #34435c;
-padding:18px 22px;
-border-radius:8px;
-color:#c5cedd;
-text-align:center;
-font-size:14px
-}
-.gallery{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:22px
-}
-.project{
-background:#111b2d;
-border:1px solid #26344b;
-border-radius:10px;
-overflow:hidden;
-transition:.25s
-}
-.project:hover{
-border-color:#d9ad55;
-transform:translateY(-5px)
-}
-.project img{
-width:100%;
-height:230px;
-object-fit:cover;
-display:block
-}
+.notice{max-width:850px;margin:0 auto 35px;background:#111b2d;border:1px solid #34435c;padding:18px 22px;border-radius:8px;color:#c5cedd;text-align:center;font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project{background:#111b2d;border:1px solid #26344b;border-radius:10px;overflow:hidden;transition:.25s}
+.project:hover{border-color:#d9ad55;transform:translateY(-5px)}
+.project img{width:100%;height:230px;object-fit:cover;display:block}
 .project-info{padding:22px}
-.project-info span{
-font-size:12px;
-color:#d9ad55;
-font-weight:bold;
-letter-spacing:1px
-}
+.project-info span{font-size:12px;color:#d9ad55;font-weight:bold;letter-spacing:1px}
 .project-info h3{margin:8px 0}
 .project-info p{font-size:14px;color:#b8c1d0}
-
-/* Design-only concept panels */
-.concept-art{
-height:230px;
-padding:25px;
-display:flex;
-align-items:center;
-justify-content:center;
-overflow:hidden;
-background:linear-gradient(135deg,#101e39,#080d19)
-}
-.art-card{
-width:100%;
-height:100%;
-border:1px solid #465878;
-border-radius:8px;
-padding:20px;
-background:linear-gradient(145deg,#172b4b,#0b1425);
-display:flex;
-flex-direction:column;
-justify-content:center;
-position:relative
-}
-.art-label{
-color:#d9ad55;
-font-size:10px;
-letter-spacing:2px;
-font-weight:bold
-}
-.art-card h3{
-font-size:23px;
-line-height:1.2;
-margin:10px 0
-}
+.concept-art{height:230px;padding:25px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#101e39,#080d19)}
+.art-card{width:100%;height:100%;border:1px solid #465878;border-radius:8px;padding:20px;background:linear-gradient(145deg,#172b4b,#0b1425);display:flex;flex-direction:column;justify-content:center;position:relative}
+.art-label{color:#d9ad55;font-size:10px;letter-spacing:2px;font-weight:bold}
+.art-card h3{font-size:23px;line-height:1.2;margin:10px 0}
 .art-card p{font-size:11px;color:#c0c9d7}
-.art-line{
-height:5px;
-width:70%;
-background:#d9ad55;
-margin-top:15px;
-border-radius:10px
-}
+.art-line{height:5px;width:70%;background:#d9ad55;margin-top:15px;border-radius:10px}
 .art-line.short{width:40%;background:#526987}
-.art-symbol{
-font-size:48px;
-color:#d9ad55;
-margin-bottom:5px
-}
-.categories{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:18px
-}
-.category{
-padding:25px;
-background:#111b2d;
-border:1px solid #26344b;
-border-radius:9px
-}
-.category span{
-color:#d9ad55;
-font-size:13px;
-font-weight:bold
-}
+.art-symbol{font-size:48px;color:#d9ad55;margin-bottom:5px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.category{padding:25px;background:#111b2d;border:1px solid #26344b;border-radius:9px}
+.category span{color:#d9ad55;font-size:13px;font-weight:bold}
 .category h3{margin-top:10px;font-size:17px}
 .why{background:#0d1628}
-.why-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:35px
-}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
 .why h2{font-size:34px;margin:15px 0}
 .why p,.why li{color:#c0c9d7;margin-bottom:12px}
 .why ul{padding-left:20px}
-.cta{
-text-align:center;
-background:linear-gradient(135deg,#17243b,#0b1221)
-}
+.cta{text-align:center;background:linear-gradient(135deg,#17243b,#0b1221)}
 .cta p{color:#c2cada}
-footer{
-text-align:center;
-padding:28px;
-background:#050912;
-color:#8d98aa;
-font-size:13px
-}
+footer{text-align:center;padding:28px;background:#050912;color:#8d98aa;font-size:13px}
 @media(max-width:850px){
 header{align-items:flex-start;flex-direction:column}
+nav{gap:10px}
 .gallery{grid-template-columns:1fr 1fr}
 .categories{grid-template-columns:1fr 1fr}
 .why-grid{grid-template-columns:1fr}
@@ -219,6 +85,7 @@ section{padding:55px 6%}
 <a href="social-media-design.html">Social Media</a>
 <a href="flyers-advertising.html">Flyers & Ads</a>
 <a href="ecommerce-solutions.html">E-commerce</a>
+<a href="amazon-promotion.html">Amazon Promotion</a>
 <a href="portfolio.html">Portfolio</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
@@ -252,7 +119,6 @@ These are illustrative design concepts, not representations of completed client 
 
 <div class="gallery">
 
-<!-- WEBSITE DESIGN -->
 <div class="project">
 <img src="./website-concept.png" alt="NEXORA website design concept">
 <div class="project-info">
@@ -262,7 +128,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- BRAND IDENTITY -->
 <div class="project">
 <img src="./brand-identity.png" alt="NEXORA brand identity concept">
 <div class="project-info">
@@ -272,7 +137,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- DIGITAL MARKETING -->
 <div class="project">
 <img src="./digital-marketing.png" alt="NEXORA digital marketing concept">
 <div class="project-info">
@@ -282,7 +146,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- SOCIAL MEDIA -->
 <div class="project">
 <div class="concept-art">
 <div class="art-card">
@@ -301,7 +164,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- ADVERTISING -->
 <div class="project">
 <div class="concept-art">
 <div class="art-card">
@@ -319,7 +181,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- E-COMMERCE -->
 <div class="project">
 <div class="concept-art">
 <div class="art-card">
@@ -338,7 +199,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- CV DESIGN -->
 <div class="project">
 <div class="concept-art">
 <div class="art-card">
@@ -356,7 +216,6 @@ These are illustrative design concepts, not representations of completed client 
 </div>
 </div>
 
-<!-- PRESENTATIONS -->
 <div class="project">
 <div class="concept-art">
 <div class="art-card">
