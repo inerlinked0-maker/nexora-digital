@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,11 +11,11 @@
 html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#080d18;color:#fff}
 :root{--gold:#d8b36a;--muted:#aab4c5;--panel:#111b2d}
-header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#080d18;border-bottom:1px solid #ffffff18;position:sticky;top:0;z-index:10}
+header{min-height:82px;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:#080d18;border-bottom:1px solid #ffffff18;position:sticky;top:0;z-index:10}
 .logo{font-size:24px;font-weight:900;letter-spacing:2px}
 .logo span{color:var(--gold)}
-nav{display:flex;gap:27px}
-nav a{color:#d5dbea;text-decoration:none;font-size:13px}
+nav{display:flex;gap:17px;flex-wrap:wrap;align-items:center}
+nav a{color:#d5dbea;text-decoration:none;font-size:12px;white-space:nowrap}
 nav a:hover{color:var(--gold)}
 .btn{display:inline-block;background:var(--gold);color:#101522;padding:14px 23px;text-decoration:none;font-size:12px;font-weight:bold;border-radius:4px}
 .btn:hover{background:#f2d18e}
@@ -49,9 +48,11 @@ section{padding:90px 8%}
 .cta p{color:var(--muted);margin-bottom:28px}
 footer{padding:30px 8%;border-top:1px solid #ffffff18;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:12px}
 footer strong{color:#fff}
+@media(max-width:1050px){
+header{justify-content:center}
+nav{justify-content:center}
+}
 @media(max-width:800px){
-header{padding:0 5%}
-nav{display:none}
 .services{grid-template-columns:1fr 1fr}
 .about{grid-template-columns:1fr}
 .about-image{height:280px}
@@ -67,8 +68,8 @@ section{padding:65px 6%}
 <body>
 
 <header>
-  <div class="logo">NEXORA<span>.</span></div>
-  
+<div class="logo">NEXORA<span>.</span></div>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="website-design.html">Website Design</a>
@@ -77,101 +78,111 @@ section{padding:65px 6%}
 <a href="social-media-design.html">Social Media</a>
 <a href="flyers-advertising.html">Flyers & Ads</a>
 <a href="ecommerce-solutions.html">E-commerce</a>
+<a href="amazon-promotion.html">Amazon Promotion</a>
 <a href="portfolio.html">Portfolio</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
 </nav>
 
-  <a class="btn" href="#contact">START A PROJECT</a>
+<a class="btn" href="#contact">START A PROJECT</a>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">WELCOME TO NEXORA DIGITAL</div>
-    <h1>Ideas Into <span>Impact.</span><br>Design Into Growth.</h1>
-    <p>We help businesses build powerful brands, professional websites and creative digital experiences that make them stand out.</p>
-    <div class="actions">
-      <a class="btn" href="#services">EXPLORE OUR SERVICES</a>
-      <a class="outline" href="#contact">LET'S WORK TOGETHER</a>
-    </div>
-  </div>
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO NEXORA DIGITAL</div>
+<h1>Ideas Into <span>Impact.</span><br>Design Into Growth.</h1>
+<p>We help businesses build powerful brands, professional websites and creative digital experiences that make them stand out.</p>
+<div class="actions">
+<a class="btn" href="#services">EXPLORE OUR SERVICES</a>
+<a class="outline" href="#contact">LET'S WORK TOGETHER</a>
+</div>
+</div>
 </section>
 
 <section id="services">
-  <div class="heading">
-    <small>WHAT WE OFFER</small>
-    <h2>Solutions For Your Business</h2>
-    <p>Creative digital services to help your business move forward.</p>
-  </div>
+<div class="heading">
+<small>WHAT WE OFFER</small>
+<h2>Solutions For Your Business</h2>
+<p>Creative digital services to help your business move forward.</p>
+</div>
 
-  <div class="services">
-    <article class="service">
-      <small>01 / WEB DESIGN</small>
-      <h3>Website Development</h3>
-      <p>Beautiful, responsive websites that introduce your business and help attract customers.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
+<div class="services">
 
-    <article class="service">
-      <small>02 / BRAND IDENTITY</small>
-      <h3>Logo & Branding</h3>
-      <p>Distinctive logos and professional brand identities that make your business memorable.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
+<article class="service">
+<small>01 / WEB DESIGN</small>
+<h3>Website Development</h3>
+<p>Beautiful, responsive websites that introduce your business and help attract customers.</p>
+<a href="website-design.html">Explore service →</a>
+</article>
 
-    <article class="service">
-      <small>03 / CAREER DESIGN</small>
-      <h3>CV & Resume Design</h3>
-      <p>Professional CVs and resumes that present your skills and experience clearly.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
+<article class="service">
+<small>02 / BRAND IDENTITY</small>
+<h3>Logo & Branding</h3>
+<p>Distinctive logos and professional brand identities that make your business memorable.</p>
+<a href="logo-branding.html">Explore service →</a>
+</article>
 
-    <article class="service">
-      <small>04 / SOCIAL MEDIA</small>
-      <h3>Social Media Graphics</h3>
-      <p>Creative social media designs to give your business a consistent online presence.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
+<article class="service">
+<small>03 / CAREER DESIGN</small>
+<h3>CV & Resume Design</h3>
+<p>Professional CVs and resumes that present your skills and experience clearly.</p>
+<a href="cv-resume.html">Explore service →</a>
+</article>
 
-    <article class="service">
-      <small>05 / ADVERTISING</small>
-      <h3>Flyers & Marketing</h3>
-      <p>Eye-catching promotional materials to communicate your products and services.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
+<article class="service">
+<small>04 / SOCIAL MEDIA</small>
+<h3>Social Media Graphics</h3>
+<p>Creative social media designs to give your business a consistent online presence.</p>
+<a href="social-media-design.html">Explore service →</a>
+</article>
 
-    <article class="service">
-      <small>06 / E-COMMERCE</small>
-      <h3>Online Stores</h3>
-      <p>Online shops designed to showcase products and make customer ordering easier.</p>
-      <a href="#contact">Request this service →</a>
-    </article>
-  </div>
+<article class="service">
+<small>05 / ADVERTISING</small>
+<h3>Flyers & Marketing</h3>
+<p>Eye-catching promotional materials to communicate your products and services.</p>
+<a href="flyers-advertising.html">Explore service →</a>
+</article>
+
+<article class="service">
+<small>06 / E-COMMERCE</small>
+<h3>Online Stores</h3>
+<p>Online shops designed to showcase products and make customer ordering easier.</p>
+<a href="ecommerce-solutions.html">Explore service →</a>
+</article>
+
+<article class="service">
+<small>07 / AMAZON MARKETING</small>
+<h3>Amazon Promotion</h3>
+<p>Product promotion, affiliate marketing content, product descriptions and digital campaign support.</p>
+<a href="amazon-promotion.html">Explore service →</a>
+</article>
+
+</div>
 </section>
 
 <section class="about" id="about">
-  <div class="about-image"></div>
-  <div>
-    <div class="eyebrow">ABOUT OUR AGENCY</div>
-    <h2>Making Digital Ideas Work.</h2>
-    <p>NEXORA DIGITAL is built around one simple idea: every ambitious business deserves a strong digital presence.</p>
-    <p>We bring creativity, design and technology together to help businesses and individuals present themselves professionally.</p>
-    <a class="btn" href="#contact">DISCUSS YOUR PROJECT</a>
-  </div>
+<div class="about-image"></div>
+<div>
+<div class="eyebrow">ABOUT OUR AGENCY</div>
+<h2>Making Digital Ideas Work.</h2>
+<p>NEXORA DIGITAL is built around one simple idea: every ambitious business deserves a strong digital presence.</p>
+<p>We bring creativity, design and technology together to help businesses and individuals present themselves professionally.</p>
+<a class="btn" href="about.html">DISCUSS YOUR PROJECT</a>
+</div>
 </section>
 
 <section class="cta" id="contact">
-  <div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
-  <h2>Let's Build Something Great.</h2>
-  <p>Have a project in mind? We'd love to hear about it.</p>
-  <a class="btn" href="mailto:?subject=Project%20Enquiry">CONTACT US</a>
-</section>inerlinked0@gmail.com
+<div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div>
+<h2>Let's Build Something Great.</h2>
+<p>Have a project in mind? We'd love to hear about it.</p>
+<a class="btn" href="mailto:inerlinked0@gmail.com?subject=Project%20Enquiry">CONTACT US</a>
+</section>
 </main>
 
 <footer>
-  <div><strong>NEXORA DIGITAL.</strong> Create. Design. Grow.</div>
-  <div>© 2026 NEXORA DIGITAL. All rights reserved.</div>
+<div><strong>NEXORA DIGITAL.</strong> Create. Transform. Connect.</div>
+<div>© 2026 NEXORA DIGITAL. All rights reserved.</div>
 </footer>
 
 </body>
