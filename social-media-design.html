@@ -7,12 +7,14 @@
 <title>Social Media Design | NEXORA DIGITAL</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#080d19;color:white;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#0c1425;border-bottom:1px solid #263047}
-.logo{font-size:23px;font-weight:900}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:#0c1425;border-bottom:1px solid #263047}
+.logo{font-size:23px;font-weight:900;white-space:nowrap}
 .logo span{color:#d9ad55}
-nav a{margin-left:20px;color:#ddd;font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:15px}
+nav a{color:#ddd;font-size:13px}
 nav a:hover{color:#d9ad55}
 .hero{padding:100px 8%;background:linear-gradient(90deg,rgba(5,10,22,.96),rgba(5,10,22,.5)),url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1600&q=85') center/cover}
 .hero-content{max-width:700px}
@@ -20,6 +22,7 @@ nav a:hover{color:#d9ad55}
 h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:18px 0}
 .hero p{color:#d0d5df;font-size:17px}
 .btn{display:inline-block;background:#d9ad55;color:#101522;padding:14px 25px;border-radius:5px;font-weight:bold;margin-top:25px}
+.btn:hover{background:#f0c979}
 section{padding:75px 8%}
 .heading{text-align:center;margin-bottom:40px}
 .heading h2{font-size:34px;margin-bottom:10px}
@@ -45,12 +48,15 @@ section{padding:75px 8%}
 footer{text-align:center;padding:28px;background:#050912;color:#8d98aa;font-size:13px}
 @media(max-width:800px){
 header{align-items:flex-start;gap:15px;flex-direction:column}
-nav a{margin:0 12px 0 0;display:inline-block}
 .services{grid-template-columns:1fr 1fr}
 .why-grid{grid-template-columns:1fr}
 .process{grid-template-columns:1fr 1fr}
 }
-@media(max-width:520px){.services,.process{grid-template-columns:1fr}}
+@media(max-width:520px){
+section{padding:55px 6%}
+.hero{padding:70px 6%}
+.services,.process{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -66,6 +72,7 @@ nav a{margin:0 12px 0 0;display:inline-block}
 <a href="social-media-design.html">Social Media</a>
 <a href="flyers-advertising.html">Flyers & Ads</a>
 <a href="ecommerce-solutions.html">E-commerce</a>
+<a href="amazon-promotion.html">Amazon Promotion</a>
 <a href="portfolio.html">Portfolio</a>
 <a href="about.html">About</a>
 <a href="contact.html">Contact</a>
