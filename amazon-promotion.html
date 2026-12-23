@@ -1,62 +1,82 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NEXORA DIGITAL Amazon promotion, affiliate marketing, product promotion and e-commerce marketing services.">
-<title>Amazon Promotion & Affiliate Marketing | NEXORA DIGITAL</title>
+<meta name="description" content="NEXORA DIGITAL Amazon promotion and affiliate marketing services.">
+<title>Amazon Promotion | NEXORA DIGITAL</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--gold:#d6ad55;--black:#080808;--white:#fff;--muted:#aaa}
+:root{--gold:#d6ad55;--bg:#080d19;--panel:#101827;--white:#fff;--muted:#aeb6c4}
 html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--white);font-family:Arial,sans-serif;line-height:1.7}
+body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.7}
 a{text-decoration:none;color:inherit}
-header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#101010;border-bottom:1px solid #292929;position:sticky;top:0;z-index:10}
-.logo{font-size:24px;font-weight:900;letter-spacing:2px}
+
+header{
+background:#080d19;
+border-bottom:1px solid rgba(214,173,85,.3);
+position:sticky;top:0;z-index:100;
+padding:17px 5%;
+display:flex;align-items:center;justify-content:space-between;
+gap:25px;flex-wrap:wrap
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;white-space:nowrap}
 .logo span{color:var(--gold)}
-nav{display:flex;gap:25px;align-items:center}
-nav a{font-size:13px;color:#ddd}
-nav a:hover{color:var(--gold)}
-.hero{padding:105px 8% 100px;background:radial-gradient(ellipse at 80% 20%,#382a13 0%,#14110b 35%,#080808 75%);text-align:center}
+nav{display:flex;align-items:center;justify-content:center;gap:19px;flex-wrap:wrap}
+nav a{font-size:12px;font-weight:bold;color:#e5e7eb;transition:.2s}
+nav a:hover,nav a.active{color:var(--gold)}
+
+.hero{
+padding:110px 8%;
+text-align:center;
+background:radial-gradient(ellipse at 50% 0%,#263044 0%,#111a2a 40%,#080d19 80%)
+}
 .tag{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:4px;text-transform:uppercase}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.12;margin:22px auto;max-width:950px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin:22px auto;max-width:950px}
 h1 span,.gold{color:var(--gold)}
-.hero p{max-width:720px;margin:0 auto;color:#c4c4c4;font-size:17px}
+.hero p{max-width:730px;margin:auto;color:#c3cad5;font-size:17px}
 .actions{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:32px}
 .btn{display:inline-block;padding:14px 25px;border:1px solid var(--gold);font-weight:bold;font-size:13px;transition:.25s}
-.btn.primary{background:var(--gold);color:#080808}
-.btn:hover{background:#fff;color:#080808;border-color:#fff}
+.btn.primary{background:var(--gold);color:#080d19}
+.btn:hover{background:white;color:#080d19;border-color:white}
+
 section{padding:85px 8%}
 .section-title{text-align:center;max-width:750px;margin:0 auto 45px}
-.section-title h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
+.section-title h2{font-size:clamp(28px,4vw,42px);margin:12px 0}
 .section-title p{color:var(--muted)}
+
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service{background:#111;border:1px solid #292929;padding:28px;transition:.25s}
+.service{background:var(--panel);border:1px solid #263247;padding:28px;transition:.25s}
 .service:hover{border-color:var(--gold);transform:translateY(-4px)}
 .number{color:var(--gold);font-size:13px;letter-spacing:2px;font-weight:bold}
 .service h3{font-size:19px;margin:13px 0}
-.service p{color:#aaa;font-size:14px}
-.process{background:#101010}
+.service p{color:var(--muted);font-size:14px}
+
+.process{background:#0c1422}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{border-top:2px solid var(--gold);padding:22px 15px;background:#151515}
+.step{border-top:2px solid var(--gold);padding:22px 15px;background:var(--panel)}
 .step h3{margin:10px 0;font-size:17px}
-.step p{color:#aaa;font-size:13px}
-.notice{max-width:850px;margin:auto;background:#151515;border-left:3px solid var(--gold);padding:25px;color:#bbb;font-size:14px}
-.cta{text-align:center;background:linear-gradient(120deg,#1c160a,#090909)}
-.cta p{max-width:650px;margin:15px auto;color:#bbb}
-footer{padding:30px 8%;border-top:1px solid #292929;text-align:center;color:#888;font-size:13px}
+.step p{color:var(--muted);font-size:13px}
+
+.notice{max-width:850px;margin:auto;background:var(--panel);border-left:3px solid var(--gold);padding:25px;color:#c1c9d5;font-size:14px}
+.cta{text-align:center;background:linear-gradient(120deg,#172238,#080d19)}
+.cta p{max-width:650px;margin:15px auto 25px;color:var(--muted)}
+
+footer{padding:30px 8%;border-top:1px solid #263247;text-align:center;color:#8993a3;font-size:13px}
 footer span{color:var(--gold)}
-@media(max-width:850px){
+
+@media(max-width:1050px){
+header{justify-content:center}
+nav{gap:15px}
 .grid{grid-template-columns:repeat(2,1fr)}
 .steps{grid-template-columns:repeat(2,1fr)}
-header{padding:0 5%}
 }
 @media(max-width:600px){
-header{height:auto;padding:20px 5%;align-items:flex-start;gap:15px;flex-direction:column}
-nav{gap:15px;flex-wrap:wrap}
-nav a{font-size:12px}
+header{padding:18px 4%;gap:15px}
+.logo{font-size:23px}
+nav{gap:12px}
+nav a{font-size:11px}
 .hero{padding:75px 6%}
 section{padding:65px 6%}
 .grid,.steps{grid-template-columns:1fr}
@@ -70,20 +90,24 @@ section{padding:65px 6%}
 <a href="index.html" class="logo">NEXORA<span>.</span></a>
 <nav>
 <a href="index.html">Home</a>
-<a href="about.html">About</a>
+<a href="website-design.html">Website Design</a>
+<a href="logo-branding.html">Logo & Branding</a>
+<a href="cv-resume.html">CV & Resume</a>
+<a href="social-media-design.html">Social Media</a>
+<a href="flyers-advertising.html">Flyers & Ads</a>
+<a href="ecommerce-solutions.html">E-commerce</a>
+<a href="amazon-promotion.html" class="active">Amazon Promotion</a>
 <a href="portfolio.html">Portfolio</a>
+<a href="about.html">About</a>
 <a href="contact.html">Contact</a>
 </nav>
 </header>
 
 <main>
-
 <div class="hero">
 <div class="tag">E-commerce Growth & Digital Marketing</div>
 <h1>Turn Products Into <span>Opportunities.</span></h1>
-<p>
-Promote products, reach potential customers and strengthen your online presence with strategic Amazon promotion and affiliate marketing content from NEXORA DIGITAL.
-</p>
+<p>Promote products, reach potential customers and strengthen your online presence with strategic Amazon promotion and affiliate marketing content from NEXORA DIGITAL.</p>
 <div class="actions">
 <a href="contact.html" class="btn primary">REQUEST THIS SERVICE</a>
 <a href="#services" class="btn">EXPLORE SERVICES</a>
@@ -94,65 +118,19 @@ Promote products, reach potential customers and strengthen your online presence 
 <div class="section-title">
 <div class="tag">What We Offer</div>
 <h2>Amazon Promotion Services</h2>
-<p>Practical promotional content and marketing support designed to help businesses, creators and affiliate marketers present products professionally.</p>
+<p>Professional promotional content and marketing support for businesses, creators and affiliate marketers.</p>
 </div>
 
 <div class="grid">
-
-<div class="service">
-<div class="number">01 / RESEARCH</div>
-<h3>Product Research Support</h3>
-<p>Research support to identify product opportunities, understand audiences and develop promotional angles.</p>
-</div>
-
-<div class="service">
-<div class="number">02 / CONTENT</div>
-<h3>Product Descriptions</h3>
-<p>Clear, engaging product descriptions and promotional copy that communicate features and benefits.</p>
-</div>
-
-<div class="service">
-<div class="number">03 / AFFILIATE</div>
-<h3>Affiliate Marketing Content</h3>
-<p>Product reviews, buying guides and comparison articles to support affiliate marketing campaigns.</p>
-</div>
-
-<div class="service">
-<div class="number">04 / SOCIAL</div>
-<h3>Social Media Promotion</h3>
-<p>Promotional content ideas and campaign creatives for Instagram, Facebook, TikTok and Pinterest.</p>
-</div>
-
-<div class="service">
-<div class="number">05 / SEO</div>
-<h3>Affiliate SEO Content</h3>
-<p>Search-friendly product articles, keyword-focused titles and content structures for discoverability.</p>
-</div>
-
-<div class="service">
-<div class="number">06 / CAMPAIGNS</div>
-<h3>Marketing Campaigns</h3>
-<p>Promotional strategies, campaign messaging and content plans built around your products and audience.</p>
-</div>
-
-<div class="service">
-<div class="number">07 / EMAIL</div>
-<h3>Email Promotions</h3>
-<p>Product recommendation emails, newsletters and promotional messages for your audience.</p>
-</div>
-
-<div class="service">
-<div class="number">08 / BRANDING</div>
-<h3>Product Marketing Graphics</h3>
-<p>Professional promotional graphics and branded marketing materials for product campaigns.</p>
-</div>
-
-<div class="service">
-<div class="number">09 / STRATEGY</div>
-<h3>Affiliate Strategy</h3>
-<p>Support with content planning, audience positioning and promotional campaign development.</p>
-</div>
-
+<div class="service"><div class="number">01 / RESEARCH</div><h3>Product Research Support</h3><p>Research support to identify product opportunities, understand audiences and develop promotional angles.</p></div>
+<div class="service"><div class="number">02 / CONTENT</div><h3>Product Descriptions</h3><p>Clear, engaging product descriptions and promotional copy that communicate features and benefits.</p></div>
+<div class="service"><div class="number">03 / AFFILIATE</div><h3>Affiliate Marketing Content</h3><p>Product reviews, buying guides and comparison articles to support affiliate marketing campaigns.</p></div>
+<div class="service"><div class="number">04 / SOCIAL</div><h3>Social Media Promotion</h3><p>Promotional content ideas and campaign creatives for Instagram, Facebook, TikTok and Pinterest.</p></div>
+<div class="service"><div class="number">05 / SEO</div><h3>Affiliate SEO Content</h3><p>Search-friendly product articles, keyword-focused titles and content structures for discoverability.</p></div>
+<div class="service"><div class="number">06 / CAMPAIGNS</div><h3>Marketing Campaigns</h3><p>Promotional strategies, campaign messaging and content plans built around your products and audience.</p></div>
+<div class="service"><div class="number">07 / EMAIL</div><h3>Email Promotions</h3><p>Product recommendation emails, newsletters and promotional messages for your audience.</p></div>
+<div class="service"><div class="number">08 / BRANDING</div><h3>Product Marketing Graphics</h3><p>Professional promotional graphics and branded marketing materials for product campaigns.</p></div>
+<div class="service"><div class="number">09 / STRATEGY</div><h3>Affiliate Strategy</h3><p>Support with content planning, audience positioning and promotional campaign development.</p></div>
 </div>
 </section>
 
@@ -162,28 +140,11 @@ Promote products, reach potential customers and strengthen your online presence 
 <h2>How We Work</h2>
 <p>A straightforward process focused on your products, audience and promotional goals.</p>
 </div>
-
 <div class="steps">
-<div class="step">
-<div class="number">STEP 01</div>
-<h3>Understand</h3>
-<p>We learn about your products, target audience and marketing objectives.</p>
-</div>
-<div class="step">
-<div class="number">STEP 02</div>
-<h3>Plan</h3>
-<p>We develop a promotional direction and suitable content strategy.</p>
-</div>
-<div class="step">
-<div class="number">STEP 03</div>
-<h3>Create</h3>
-<p>We prepare the agreed promotional content and marketing materials.</p>
-</div>
-<div class="step">
-<div class="number">STEP 04</div>
-<h3>Deliver</h3>
-<p>You receive your completed materials and guidance for using them.</p>
-</div>
+<div class="step"><div class="number">STEP 01</div><h3>Understand</h3><p>We learn about your products, target audience and marketing objectives.</p></div>
+<div class="step"><div class="number">STEP 02</div><h3>Plan</h3><p>We develop a promotional direction and suitable content strategy.</p></div>
+<div class="step"><div class="number">STEP 03</div><h3>Create</h3><p>We prepare the agreed promotional content and marketing materials.</p></div>
+<div class="step"><div class="number">STEP 04</div><h3>Deliver</h3><p>You receive your completed materials and guidance for using them.</p></div>
 </div>
 </section>
 
@@ -193,7 +154,7 @@ Promote products, reach potential customers and strengthen your online presence 
 <h2>Transparent Affiliate Promotion</h2>
 </div>
 <div class="notice">
-NEXORA DIGITAL provides digital marketing, promotional content and creative services. We are not Amazon and do not represent Amazon. Affiliate commissions, product availability and sales results are not guaranteed. Affiliate links and promotional content must follow the applicable platform rules, advertising requirements and disclosure guidelines. Clients are responsible for their own affiliate accounts and programme compliance.
+NEXORA DIGITAL provides digital marketing, promotional content and creative services. We are not Amazon and do not represent Amazon. Affiliate commissions, product availability and sales results are not guaranteed. Affiliate links and promotional content must follow applicable platform rules, advertising requirements and disclosure guidelines. Clients are responsible for their own affiliate accounts and programme compliance.
 </div>
 </section>
 
@@ -203,7 +164,6 @@ NEXORA DIGITAL provides digital marketing, promotional content and creative serv
 <p>Let's develop professional promotional content and a marketing strategy that supports your business goals.</p>
 <a href="contact.html" class="btn primary">START YOUR PROJECT</a>
 </section>
-
 </main>
 
 <footer>
